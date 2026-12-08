@@ -14,7 +14,7 @@ from auth import *  # noqa: F401,F403 — issue_token, set_scope, get_scope
 logger = logging.getLogger("chem-api")
 logging.basicConfig(level=logging.INFO)
 
-app = FastAPI(
+app = FastAPIXXXX(
     title="Chemical Lookup Integration API",
     description=(
         "Chemical structure lookup & registration service for the research ELN — "
