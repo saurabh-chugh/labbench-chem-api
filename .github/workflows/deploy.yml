@@ -19,7 +19,7 @@ jobs:
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            cd /home/ec2-user/demo_api || mkdir -p /home/ec2-user/demo_api && cd /home/ec2-user/demo_api
+            cd /home/ec2-user/labbench-chem-api || { mkdir -p /home/ec2-user/labbench-chem-api && cd /home/ec2-user/labbench-chem-api; }
             if [ -d ".git" ]; then
               git pull origin main
             else
@@ -28,4 +28,4 @@ jobs:
             python3 -m venv venv
             source venv/bin/activate
             pip install -r requirements.txt
-            sudo systemctl restart demo_api
+            sudo systemctl restart chem-api
